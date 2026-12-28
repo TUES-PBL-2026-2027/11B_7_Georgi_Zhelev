@@ -27,7 +27,6 @@ public class Rocket {
     @Column(name = "created_at", nullable = false, insertable = false, updatable = false)
     private LocalDateTime createdAt;
 
-    // Една ракета има от 1 до 3 степени, подредени по stage_order.
     @OneToMany(mappedBy = "rocket", cascade = CascadeType.ALL, orphanRemoval = true)
     @OrderBy("stageOrder")
     private List<Stage> stages = new ArrayList<>();

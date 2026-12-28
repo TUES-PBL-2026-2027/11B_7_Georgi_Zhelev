@@ -1,7 +1,3 @@
--- RocketSim: схема на базата данни (MySQL 8)
--- Пуска се при всяко стартиране на приложението, затова е с IF NOT EXISTS.
--- Единиците за измерване са в името на колоната (_kg, _m, _s).
-
 CREATE TABLE IF NOT EXISTS users (
     id            INT AUTO_INCREMENT PRIMARY KEY,
     username      VARCHAR(50)  NOT NULL UNIQUE,

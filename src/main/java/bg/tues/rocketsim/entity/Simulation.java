@@ -26,7 +26,6 @@ public class Simulation {
     @Column(nullable = false)
     private SimulationStatus status = SimulationStatus.QUEUED;
 
-    // Резултатите са празни (NULL), докато симулацията не завърши.
     @Column(name = "max_altitude_m")
     private Double maxAltitudeM;
 
